@@ -1,0 +1,34 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  font-family: "Inter", sans-serif;
+  background: #f8fafc;
+}
+
+
+/* ---------- Disabled TextField ---------- */
+
+.MuiInputBase-input.Mui-disabled {
+  -webkit-text-fill-color: #374151 !important;
+  color: #374151 !important;
+}
+
+.MuiInputLabel-root.Mui-disabled {
+  color: #6B7280 !important;
+}
+
+.MuiOutlinedInput-root.Mui-disabled .MuiOutlinedInput-notchedOutline {
+  border-color: #BFC6D1 !important;
+}
+
+.MuiOutlinedInput-root {
+  border-radius: 10px;
+}
